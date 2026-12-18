@@ -18,7 +18,7 @@ public class SpawnManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        enemyCount = FindObjectsByType<Enemy>().Length;
+        enemyCount = FindObjectsByType<Enemy>(FindObjectsSortMode.None).Length;
 
         if(enemyCount == 0)
         {
