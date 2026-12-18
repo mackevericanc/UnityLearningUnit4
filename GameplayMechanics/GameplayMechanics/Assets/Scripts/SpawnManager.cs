@@ -4,7 +4,7 @@ using System.Collections.Generic;
 public class SpawnManager : MonoBehaviour
 {
     public int enemyCount;
-    public int waveNumber;
+    public int waveNumber = 1;
     public GameObject powerupPrefab;
     public GameObject enemyPrefab;
     private float spawnRange = 9.0f;
@@ -18,7 +18,7 @@ public class SpawnManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        enemyCount = FindObjectsByType<Enemy>(FindObjectsSortMode.None).Length;
+        enemyCount = FindObjectsByType<Enemy>().Length;
 
         if(enemyCount == 0)
         {
