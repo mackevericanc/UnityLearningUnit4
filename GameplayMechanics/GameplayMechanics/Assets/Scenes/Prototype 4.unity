@@ -478,6 +478,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d809ec7c7d55384dbac08e69d0bbe86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
+  enemyCount: 0
+  waveNumber: 0
+  powerupPrefab: {fileID: 1520398470}
   enemyPrefab: {fileID: 7903865238598859552, guid: 017d9d153a26d5c429ed3decb76028d3, type: 3}
 --- !u!1 &1211016355
 GameObject:
@@ -846,6 +849,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 8878a37eb67ddac4ead51890a31d6a18, type: 3}
+--- !u!1 &1520398470 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 801296359361147263, guid: 1485659854ad3534b896fa229efcb739, type: 3}
+  m_PrefabInstance: {fileID: 8292495783514978428}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2013847585
 GameObject:
   m_ObjectHideFlags: 0
